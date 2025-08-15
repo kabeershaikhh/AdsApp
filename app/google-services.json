@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385694656016",
+    "project_id": "ads1224i4",
+    "storage_bucket": "ads1224i4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385694656016:android:a9e27e0359a8ac0b2d8c95",
+        "android_client_info": {
+          "package_name": "com.example.adsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW9py8xg4bO1Miq0S73rBQIirwJZDEFzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
